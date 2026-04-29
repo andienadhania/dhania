@@ -1,0 +1,9 @@
+{
+  "name": "SMK Prima Unggul Portal",
+  "description": "Aplikasi Ujian Online & Absensi Siswa/Guru SMK Prima Unggul dengan fitur anti-nyontek 3D UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
